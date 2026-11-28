@@ -954,7 +954,7 @@ const Lanyard = ({
       const anchorFactor = typeof s.anchor === 'number' ? s.anchor : ANCHORS[s.anchor] ?? 0.5;
       const anchorX = centerX + (anchorFactor - 0.5) * view.stageWidth * worldPerPixel;
       const stageTopY = centerY + (view.height / 2 - view.offset) * worldPerPixel;
-      const anchorY = centerY + viewHeight / 2 + 0.2;
+      const anchorY = stageTopY + 0.2;
       const cardTop = stageTopY - stageHeight * mix(0.12, 0.42, clamp(s.strapLength, 0, 1));
       const hangTop = cardTop + (layout.hangY - layout.height / 2);
       sim.anchor.set(anchorX, anchorY, 0);
